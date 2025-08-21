@@ -1,0 +1,22 @@
+const functions = require("./functions");
+
+console.log("add(2, 3) =", functions.add(2, 3));
+console.log("subtract(5, 2) =", functions.subtract(5, 2));
+console.log("multiply(4, 6) =", functions.multiply(4, 6));
+console.log("divide(10, 2) =", functions.divide(10, 2));
+console.log("modulus(10, 3) =", functions.modulus(10, 3));
+console.log("power(2, 8) =", functions.power(2, 8));
+console.log("squareRoot(16) =", functions.squareRoot(16));
+console.log("cubeRoot(27) =", functions.cubeRoot(27));
+console.log("absolute(-42) =", functions.absolute(-42));
+console.log("factorial(5) =", functions.factorial(5));
+console.log("log(2.718281828459045) =", functions.log(2.718281828459045));
+console.log("log10(1000) =", functions.log10(1000));
+console.log("sin(Math.PI / 2) =", functions.sin(Math.PI / 2));
+console.log("cos(0) =", functions.cos(0));
+console.log("tan(Math.PI / 4) =", functions.tan(Math.PI / 4));
+console.log("min(3, 7) =", functions.min(3, 7));
+console.log("max(3, 7) =", functions.max(3, 7));
+console.log("round(4.6) =", functions.round(4.6));
+console.log("ceil(4.2) =", functions.ceil(4.2));
+console.log("floor(4.8) =", functions.floor(4.8));

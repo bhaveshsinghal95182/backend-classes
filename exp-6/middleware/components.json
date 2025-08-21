@@ -1,0 +1,11 @@
+{
+  "name": "middleware",
+  "language": "js",
+  "architecture": {
+    "src": true,
+    "structured": true,
+    "docker": false
+  },
+  "generated": "2025-08-21T08:31:13.522Z",
+  "version": "1.3.3"
+}
